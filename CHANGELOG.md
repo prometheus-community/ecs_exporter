@@ -1,3 +1,8 @@
+## 0.7.1 / 2026-12-16
+
+* [SECURITY] Pick up security fixes in Go 1.27.3, 1.27.4, and 1.27.5, including
+  the eMudhra intermediate cert distrust. #205
+
 ## 0.7.0 / 2026-10-16
 * [ENHANCEMENT] Add new metrics: `ecs_container_cpu_user_seconds_total`,
   `ecs_container_cpu_kernel_seconds_total`, `ecs_task_clock_error_bound_seconds`,
